@@ -89,15 +89,8 @@ Beginner-friendly Python project demonstrating core programming fundamentals.
 - **Learning Outcomes:** Python fundamentals, functions, control flow
 - **Link:** [Repository](https://github.com/Karamthot-anil-naik/python.calculator)
 - **Status:** ✅ Learning Project
-
 ---
 
-### 🚀 **First GitHub Project** 
-Initial exploration into GitHub and version control.
-- **Status:** Learning Journey
-- **Link:** [Repository](https://github.com/Karamthot-anil-naik/my-first-project)
-
----
 
 ## 📚 Research & Publications
 
@@ -125,20 +118,3 @@ I'm actively seeking opportunities in:
 - 🌐 **Portfolio:** [anil-portfolio-rho.vercel.app](https://anil-portfolio-rho.vercel.app/)
 - 💻 **GitHub:** [github.com/Karamthot-anil-naik](https://github.com/Karamthot-anil-naik)
 
----
-
-## 🚀 My GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Karamthot-anil-naik&show_icons=true&theme=radical)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Karamthot-anil-naik&layout=compact&theme=radical)
-
----
-
-## 💡 Tech Philosophy
-
-*"Data tells stories. My job is to listen carefully and translate those stories into actionable strategies that drive innovation and growth."*
-
----
-
-**⭐ Feel free to explore my repositories, fork interesting projects, and reach out for collaborations!**
